@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Abhishekcod1e/LeetCode/tree/master/0067-add-binary) |
 | [1688-count-of-matches-in-tournament](https://github.com/Abhishekcod1e/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/1929-concatenation-of-array) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/Abhishekcod1e/LeetCode/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Abhishekcod1e/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Abhishekcod1e/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Abhishekcod1e/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1143-longest-common-subsequence](https://github.com/Abhishekcod1e/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Abhishekcod1e/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/Abhishekcod1e/LeetCode/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [3110-score-of-a-string](https://github.com/Abhishekcod1e/LeetCode/tree/master/3110-score-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhishekcod1e/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
