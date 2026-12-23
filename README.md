@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Abhishekcod1e/LeetCode/tree/master/0290-word-pattern) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Abhishekcod1e/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Abhishekcod1e/LeetCode/tree/master/3731-find-missing-elements) |
 | [3945-digit-frequency-score](https://github.com/Abhishekcod1e/LeetCode/tree/master/3945-digit-frequency-score) |
 ## Math
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Abhishekcod1e/LeetCode/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
 | [3110-score-of-a-string](https://github.com/Abhishekcod1e/LeetCode/tree/master/3110-score-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhishekcod1e/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Abhishekcod1e/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Abhishekcod1e/LeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhishekcod1e/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Abhishekcod1e/LeetCode/tree/master/0055-jump-game) |
 | [1323-maximum-69-number](https://github.com/Abhishekcod1e/LeetCode/tree/master/1323-maximum-69-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhishekcod1e/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
@@ -276,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0229-majority-element-ii](https://github.com/Abhishekcod1e/LeetCode/tree/master/0229-majority-element-ii) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
