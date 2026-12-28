@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Abhishekcod1e/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/Abhishekcod1e/LeetCode/tree/master/0521-longest-uncommon-subsequence-i) |
 | [1143-longest-common-subsequence](https://github.com/Abhishekcod1e/LeetCode/tree/master/1143-longest-common-subsequence) |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Abhishekcod1e/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Abhishekcod1e/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1844-replace-all-digits-with-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhishekcod1e/LeetCode/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Abhishekcod1e/LeetCode/tree/master/0155-min-stack) |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Abhishekcod1e/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Abhishekcod1e/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 ## Design
 |  |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhishekcod1e/LeetCode/tree/master/0020-valid-parentheses) |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Abhishekcod1e/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Longest Common Subsequence
 |  |
 | ------- |
