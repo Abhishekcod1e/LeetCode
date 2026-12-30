@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Abhishekcod1e/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Abhishekcod1e/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/Abhishekcod1e/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Abhishekcod1e/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Abhishekcod1e/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Abhishekcod1e/LeetCode/tree/master/0290-word-pattern) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Abhishekcod1e/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/Abhishekcod1e/LeetCode/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhishekcod1e/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Abhishekcod1e/LeetCode/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Abhishekcod1e/LeetCode/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhishekcod1e/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2284-sender-with-largest-word-count](https://github.com/Abhishekcod1e/LeetCode/tree/master/2284-sender-with-largest-word-count) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhishekcod1e/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
